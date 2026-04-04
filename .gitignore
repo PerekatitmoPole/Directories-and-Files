@@ -2,3 +2,7 @@
 .env
 target/
 out/
+.m2/
+.mvn/
+.m2/repository/
+.mvn/wrapper/

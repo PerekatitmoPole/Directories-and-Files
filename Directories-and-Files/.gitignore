@@ -32,3 +32,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+.mvn/
+.m2/
+.m2/repository/
+.mvn/wrapper/
